@@ -2,6 +2,10 @@
   <img src="https://raw.githubusercontent.com/Canary-ECAD/.github/main/assets/canary-ecad.png" width="140" alt="Canary E-cad"/>
 </p>
 
+> [!IMPORTANT]
+> **This project has moved to [nilres/OpenECraft](https://github.com/nilres/OpenECraft).**
+> Development now happens there. This repository is archived and kept read-only for reference.
+
 # open-ecad
 
 **Open-source electrical CAD, built in Rust.** The domain model is derived
